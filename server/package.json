@@ -1,0 +1,39 @@
+{
+  "name": "hammy-ledger-server",
+  "version": "1.0.0",
+  "description": "仓鼠记账服务端",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "dev:debug": "LOG_LEVEL=debug nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "accounting",
+    "voice",
+    "ledger"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "express": "^5.1.0",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "openai": "^6.10.0",
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.7.4",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Hammy Ledger (开发环境)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "--dart-define-from-file",
+                ".env.development"
+            ]
+        },
+        {
+            "name": "Hammy Ledger (生产环境)",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "args": [
+                "--dart-define-from-file",
+                ".env.production"
+            ]
+        }
+    ]
+}
